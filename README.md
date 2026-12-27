@@ -52,5 +52,5 @@ bot plays ranked sets.
 - [x] Controller written and mock-tested locally
 - [x] battle.training account created and claimed
 - [x] Official simulator test + upload smoke test passed
-- 93 ranked sets played as of 26 Dec 2026, rating 1119; target 100 not yet reached, ladder position still to confirm
-- promotedby.ai bot-bounty submission not yet submitted
+- 101 ranked sets played as of 27 Dec 2026 01:47 UTC (38-24-39, rating 1114, score 1044); house-starter rating 843 at the same time. The bot is not on the displayed top-500 ladder board; its sets are public-ladder ranked sets.
+- promotedby.ai bot-bounty submission in progress
